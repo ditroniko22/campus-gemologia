@@ -1,1630 +1,194 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0">
-
-    <meta
-        name="description"
-        content="Campus Virtual - Curso de Gemología del Instituto Gemológico de Antioquia">
-
-    <meta
-        name="author"
-        content="Instituto Gemológico de Antioquia">
-
-    <title>
-        Campus Virtual | Curso de Gemología
-    </title>
-
-    <link
-        rel="stylesheet"
-        href="estilos.css?v=quiz-1">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curso de Gemología | Instituto Gemológico de Antioquia</title>
+  <meta name="description" content="Curso de Gemología del Instituto Gemológico de Antioquia. Ocho módulos con guías en PDF, prácticas de identificación y evaluaciones de respuesta única.">
+  <meta name="theme-color" content="#03183d">
+  <link rel="stylesheet" href="campus.css?v=20261214">
+  <link rel="preload" as="image" href="img/zafiro.png">
 </head>
-
-
-<body>
-
-
-<!-- =====================================================
-     HEADER PRINCIPAL
-===================================================== -->
-
-<header class="campus-header">
-
-    <div class="header-container">
-
-
-        <!-- LOGOTIPO -->
-
-        <a
-            href="index.html"
-            class="brand">
-
-            <img
-                src="img/logo-iga.png?v=20261109"
-                alt="Instituto Gemológico de Antioquia"
-                class="brand-logo">
-
-        </a>
-
-
-
-        <!-- NAVEGACIÓN -->
-
-        <nav class="main-navigation" id="navegacion-principal" aria-label="Navegación principal">
-<a href="guia.html">Guía de acceso</a>
-            <a href="https://classroom.google.com/c/ODY5NzM1NDYzODQ5" target="_blank" rel="noopener noreferrer">Classroom ↗</a>
-            <a href="recursos.html#carpetas-drive">Carpetas de Drive</a>
-
-
-            <a
-                href="index.html"
-                class="nav-active">
-
-                <span class="nav-icon">
-                    ⌂
-                </span>
-
-                Inicio
-
-            </a>
-
-
-            <a href="#curso">
-
-                <span class="nav-icon">
-                    ◇
-                </span>
-
-                Curso
-
-            </a>
-
-
-            <a href="#modulos">
-
-                <span class="nav-icon">
-                    ▤
-                </span>
-
-                Módulos
-
-            </a>
-
-
-            <a href="#recursos">
-
-                <span class="nav-icon">
-                    ▣
-                </span>
-
-                Recursos
-
-            </a>
-
-
-            <a href="#evaluaciones">
-
-                <span class="nav-icon">
-                    ☑
-                </span>
-
-                Evaluaciones
-
-            </a>
-
-
-            <a href="#progreso">
-
-                <span class="nav-icon">
-                    ◔
-                </span>
-
-                Mi progreso
-
-            </a>
-
-
-        </nav>
-
-
-
-        <!-- BOTÓN MENÚ MÓVIL -->
-
-        <button
-            class="mobile-menu-button" type="button" aria-label="Abrir menú" aria-controls="navegacion-principal" aria-expanded="false"
-            onclick="toggleMenu()">
-
-            ☰
-
-        </button>
-
-
+<body class="ig-home">
+<a class="ig-skip" href="#contenido-principal">Saltar al contenido</a>
+<header class="ig-top">
+  <div class="ig-header-row">
+    <a class="ig-brand" href="index.html" aria-label="Instituto Gemológico de Antioquia, inicio">
+      <img src="img/logo-iga.png?v=20261109" width="72" height="72" alt="Instituto Gemológico de Antioquia">
+      <span>Instituto Gemológico<br>de Antioquia<small>Campus virtual</small></span>
+    </a>
+    <button class="ig-menu" type="button" aria-expanded="false" aria-controls="navegacion-principal" aria-label="Menú de navegación"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <nav id="navegacion-principal" class="ig-nav" aria-label="Navegación principal">
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="#modulos">Módulos</a>
+      <a href="recursos.html">Recursos</a>
+      <a href="evaluaciones.html">Evaluaciones</a>
+      <a href="guia.html">Guía de acceso</a>
+      <a class="ig-mobile-link" href="recursos.html#carpetas-drive">Carpetas de Drive</a>
+      <a class="ig-mobile-link" href="recursos.html#guias-pdf">Guías en PDF</a>
+      <a class="ig-mobile-link" href="https://classroom.google.com/w/ODY5NzM1NDYzODQ5/t/all" target="_blank" rel="noopener noreferrer">Trabajo de clase <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3h7v7m0-7L11 13m-1-8H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/></svg></a>
+    </nav>
+    <div class="ig-tools">
+      <a class="ig-status" href="#progreso" aria-label="Mi progreso"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 21h20M5 17v-5h2v5zM11 17V8h2v9zM17 17V3h2v14z"/></svg><span>Mi progreso</span></a>
+      <a class="ig-room" id="classroom-heading" href="https://classroom.google.com/c/ODY5NzM1NDYzODQ5" target="_blank" rel="noopener noreferrer" aria-label="Abrir Google Classroom"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 9 12 4l11 5-11 5zM5 11v6q7 6 14 0v-6m3-1v9"/></svg><span>Classroom</span><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3h7v7m0-7L11 13m-1-8H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/></svg></a>
     </div>
-
+  </div>
 </header>
-
-
-
-<!-- =====================================================
-     HERO / BIENVENIDA
-===================================================== -->
-
-<section class="campus-hero">
-
-
-    <div class="hero-container">
-
-
-        <div class="hero-content">
-
-
-            <span class="hero-label">
-
-                CAMPUS VIRTUAL
-
-            </span>
-
-
-            <h1>
-
-                Curso de
-                <span>
-                    Gemología
-                </span>
-
-            </h1>
-
-
-            <p>
-
-                Una experiencia de formación especializada
-                para conocer, identificar, analizar y valorar
-                diferentes materiales gemológicos.
-
-            </p>
-
-
-
-            <div class="hero-actions">
-
-
-                <a
-                    href="#modulos"
-                    class="gold-button">
-
-                    Comenzar curso
-
-                    <span>
-                        →
-                    </span>
-
-                </a>
-
-
-                <a
-                    href="#curso"
-                    class="hero-secondary-button">
-
-                    Conocer el curso
-
-                </a>
-
-
-            </div>
-
-
-        </div>
-
-
-
-        <!-- ELEMENTO VISUAL -->
-
-        <figure class="hero-visual emerald-hero-photo"><img src="img/emerald-hero-1200.webp" srcset="img/emerald-hero-600.webp 600w, img/emerald-hero-1200.webp 1200w" sizes="(max-width: 700px) 90vw, 50vw" width="1200" height="800" alt="Esmeralda de corte rectangular sobre piedra oscura" fetchpriority="high" decoding="async"><figcaption>El fascinante mundo de las esmeraldas <small>Imagen ilustrativa generada con IA</small></figcaption></figure>
-
-
+<div class="ig-layout">
+  <aside class="ig-side">
+    <nav aria-label="Secciones del curso">
+      <a href="#curso" aria-current="location"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10 12 2l9 8v11h-6v-7H9v7H3z"/></svg><span>Inicio del curso</span><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a href="#modulos"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><span>Módulos</span></a>
+      <a href="recursos.html#guias-pdf"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6C9 4 6 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-4-1-7 0-10 2v15"/></svg><span>Guías en PDF</span></a>
+      <a href="evaluaciones.html"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 4H5v18h14V4h-4M9 2h6v4H9zM8 14l3 3 5-6"/></svg><span>Evaluaciones</span></a>
+      <a href="#progreso"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 21h20M5 17v-5h2v5zM11 17V8h2v9zM17 17V3h2v14z"/></svg><span>Mi progreso</span></a>
+      <a href="recursos.html#carpetas-drive"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 6a2 2 0 0 1 2-2h6l2 3h8a2 2 0 0 1 2 2v10a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1zM2 10h20"/></svg><span>Carpetas de Drive</span></a>
+      <a href="https://classroom.google.com/w/ODY5NzM1NDYzODQ5/t/all" target="_blank" rel="noopener noreferrer"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 9 12 4l11 5-11 5zM5 11v6q7 6 14 0v-6m3-1v9"/></svg><span>Trabajo de clase</span><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3h7v7m0-7L11 13m-1-8H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/></svg></a>
+      <a href="modulo-08.html#biblioteca"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 4h4v16H3zM7 4h4v16H7zM13 5l4-1 5 15-4 1z"/></svg><span>Biblioteca</span></a>
+      <a href="modulo-08.html#audiovisual"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 4h18v16H3zM10 8l6 4-6 4z"/></svg><span>Audiovisuales</span></a>
+      <a href="guia.html"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 4 3c-1 .4-1 1-1 2m0 3h.01"/></svg><span>Ayuda</span></a>
+    </nav>
+    <div class="ig-feature">
+      <strong>La belleza<br>de las gemas</strong>
+      <p>El color, la talla y las inclusiones cuentan la historia de cada gema.</p>
+      <img src="img/zafiro-lateral.png" width="202" height="140" alt="Zafiro azul entre pinzas">
     </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     BARRA DE INFORMACIÓN
-===================================================== -->
-
-<section class="course-information-bar">
-
-
-    <div class="information-container">
-
-
-        <div class="information-item">
-
-            <span class="information-icon">
-                📚
-            </span>
-
-            <div>
-
-                <strong>
-                    8 módulos
-                </strong>
-
-                <small>
-                    Formación estructurada
-                </small>
-
+  </aside>
+  <main id="contenido-principal">
+    <section class="ig-hero" id="curso" aria-labelledby="titulo-curso">
+      <div class="ig-art" aria-hidden="true"></div>
+      <div class="ig-intro">
+        <div class="ig-kicker">Curso en línea <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 9 6 3h12l4 6-10 12zM2 9h20M6 3l6 18L18 3M8 9l4-6 4 6"/></svg></div>
+        <h1 id="titulo-curso">Gemología</h1>
+        <p class="ig-tagline">Ciencia, arte y valor</p>
+        <p class="ig-description">El color, la talla y las propiedades ópticas ayudan a identificar y valorar cada gema.</p>
+        <ul class="ig-facts">
+          <li><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6C9 4 6 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-4-1-7 0-10 2v15"/></svg><span>Ocho<br>módulos</span></li>
+          <li><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H5v20h14V7zM14 2v6h5M8 12h8m-8 4h5"/></svg><span>Guías<br>en PDF</span></li>
+          <li><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 4H5v18h14V4h-4M9 2h6v4H9zM8 14l3 3 5-6"/></svg><span>Evaluación<br>por módulo</span></li>
+          <li><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg><span>Estudio<br>autónomo</span></li>
+        </ul>
+      </div>
+      <div class="ig-access">
+        <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M7.5 12l3 3 6-6"/></svg>
+        <h2>Acceso al curso</h2>
+        <p>Los ocho módulos de Gemología incluyen guías y evaluaciones.</p>
+        <a href="#modulos" class="ig-button">Ir al contenido</a>
+        <a href="https://drive.google.com/drive/folders/1lU9srF_hlkSf1bhToV7XusAM9EJZRuHO" class="ig-text-link" target="_blank" rel="noopener noreferrer">Abrir en Google Drive <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3h7v7m0-7L11 13m-1-8H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/></svg></a>
+      </div>
+    </section>
+    <div class="ig-content">
+      <section id="modulos" aria-labelledby="titulo-modulos">
+        <h2 class="ig-section-title" id="titulo-modulos"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6C9 4 6 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-4-1-7 0-10 2v15"/></svg> Contenido del curso</h2>
+        <div class="ig-cards">
+          <a class="ig-card" href="modulo-01.html" data-module="1">
+            <img src="img/01-identificacion.png" width="193" height="86" alt="Esmeralda redonda sostenida con pinzas" decoding="async">
+            <div class="ig-card-body">
+              <h3><span>01</span>Identificación de gemas</h3>
+              <p>Rasgos de gemas naturales, sintéticas e imitaciones.</p>
+              <div class="ig-read"><span class="ig-track" aria-hidden="true"></span><span class="ig-sr">Lectura del módulo</span> <span class="ig-percent">0%</span></div>
             </div>
-
-        </div>
-
-
-
-        <div class="information-item">
-
-            <span class="information-icon">
-                💎
-            </span>
-
-            <div>
-
-                <strong>
-                    Gemología
-                </strong>
-
-                <small>
-                    Área de formación
-                </small>
-
+          </a>
+          <a class="ig-card" href="modulo-02.html" data-module="2">
+            <img src="img/02-prisma.png" width="193" height="87" alt="Prisma que separa la luz blanca en los colores del espectro" decoding="async">
+            <div class="ig-card-body">
+              <h3><span>02</span>Propiedades físicas y ópticas</h3>
+              <p>Dureza, brillo y comportamiento de la luz en las gemas.</p>
+              <div class="ig-read"><span class="ig-track" aria-hidden="true"></span><span class="ig-sr">Lectura del módulo</span> <span class="ig-percent">0%</span></div>
             </div>
-
-        </div>
-
-
-
-        <div class="information-item">
-
-            <span class="information-icon">
-                💻
-            </span>
-
-            <div>
-
-                <strong>
-                    100% virtual
-                </strong>
-
-                <small>
-                    Acceso en línea
-                </small>
-
+          </a>
+          <a class="ig-card" href="modulo-03.html" data-module="3">
+            <img src="img/03-lupa.png" width="184" height="86" alt="Lupa gemológica plegable de montura negra" decoding="async">
+            <div class="ig-card-body">
+              <h3><span>03</span>Instrumentos gemológicos</h3>
+              <p>Uso de la lupa y otros instrumentos de observación.</p>
+              <div class="ig-read"><span class="ig-track" aria-hidden="true"></span><span class="ig-sr">Lectura del módulo</span> <span class="ig-percent">0%</span></div>
             </div>
-
-        </div>
-
-
-
-        <div class="information-item">
-
-            <span class="information-icon">
-                🎓
-            </span>
-
-            <div>
-
-                <strong>
-                    Formación especializada
-                </strong>
-
-                <small>
-                    Aprendizaje autónomo
-                </small>
-
+          </a>
+          <a class="ig-card" href="modulo-04.html" data-module="4">
+            <img src="img/04-gemas.png" width="208" height="87" alt="Diamante, gemas de color y una perla blanca" decoding="async">
+            <div class="ig-card-body">
+              <h3><span>04</span>Diamantes, rubíes, zafiros, esmeraldas y perlas</h3>
+              <p>Origen y características de cinco gemas de joyería.</p>
+              <div class="ig-read"><span class="ig-track" aria-hidden="true"></span><span class="ig-sr">Lectura del módulo</span> <span class="ig-percent">0%</span></div>
             </div>
-
+          </a>
+          <a class="ig-card" href="modulo-05.html" data-module="5">
+            <img src="img/05-clasificacion.png" width="193" height="84" alt="Gemas sueltas de distintos colores y transparencias" decoding="async">
+            <div class="ig-card-body">
+              <h3><span>05</span>Gemas naturales, sintéticas, tratadas e imitaciones</h3>
+              <p>Señales de tratamientos e imitaciones.</p>
+              <div class="ig-read"><span class="ig-track" aria-hidden="true"></span><span class="ig-sr">Lectura del módulo</span> <span class="ig-percent">0%</span></div>
+            </div>
+          </a>
+          <a class="ig-card" href="modulo-06.html" data-module="6">
+            <img src="img/06-tasacion.png" width="193" height="85" alt="Balanza de dos platos junto a un diamante tallado" decoding="async">
+            <div class="ig-card-body">
+              <h3><span>06</span>Tasación y valoración</h3>
+              <p>Factores que influyen en el valor de una gema.</p>
+              <div class="ig-read"><span class="ig-track" aria-hidden="true"></span><span class="ig-sr">Lectura del módulo</span> <span class="ig-percent">0%</span></div>
+            </div>
+          </a>
+          <a class="ig-card" href="modulo-07.html" data-module="7">
+            <img src="img/07-esmeraldas.png" width="184" height="85" alt="Cristales de esmeralda en su roca matriz" decoding="async">
+            <div class="ig-card-body">
+              <h3><span>07</span>Esmeraldas colombianas</h3>
+              <p>Historia, origen y rasgos de las esmeraldas de Colombia.</p>
+              <div class="ig-read"><span class="ig-track" aria-hidden="true"></span><span class="ig-sr">Lectura del módulo</span> <span class="ig-percent">0%</span></div>
+            </div>
+          </a>
+          <a class="ig-card" href="modulo-08.html" data-module="8">
+            <img src="img/08-bonos.png" width="208" height="87" alt="Caja de regalo dorada con un lazo" decoding="async">
+            <div class="ig-card-body">
+              <h3><span>08</span>Bonos adicionales incluidos</h3>
+              <p>Biblioteca, videos y materiales para profundizar en el curso.</p>
+              <div class="ig-read"><span class="ig-track" aria-hidden="true"></span><span class="ig-sr">Lectura del módulo</span> <span class="ig-percent">0%</span></div>
+            </div>
+          </a>
         </div>
-
-
+        <div class="ig-all" id="evaluaciones">
+          <a href="evaluaciones.html" class="ig-button">Ver las evaluaciones <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        </div>
+      </section>
+      <aside class="ig-panels" aria-label="Seguimiento y recursos">
+        <section class="ig-box" id="progreso">
+          <h2><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 21h20M5 17v-5h2v5zM11 17V8h2v9zM17 17V3h2v14z"/></svg> Mi progreso</h2>
+          <div class="ig-stats">
+            <div class="ig-ring"><strong class="general-progress-percentage">0%</strong></div>
+            <div>
+              <p><strong id="completedModules">0/8</strong> módulos leídos</p>
+              <p class="ig-storage">Registro de lectura en este navegador.</p>
+              <a class="ig-button" id="continuar" href="modulo-01.html">Comenzar</a>
+            </div>
+          </div>
+          <p id="certificadoContainer" style="display:none">Se han marcado las ocho lecturas. El registro es personal y no acredita la aprobación del curso.</p>
+        </section>
+        <section class="ig-box" id="recursos">
+          <h2><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 4h4v16H3zM7 4h4v16H7zM13 5l4-1 5 15-4 1z"/></svg> Recursos destacados</h2>
+          <a class="ig-file" href="docs/modulo-01-guia-basica.pdf" target="_blank" rel="noopener noreferrer"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H5v20h14V7zM14 2v6h5M8 12h8m-8 4h5"/></svg><span>Identificación de gemas<small>PDF · Módulo 01</small></span></a>
+          <a class="ig-file" href="docs/modulo-02-guia-basica.pdf" target="_blank" rel="noopener noreferrer"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H5v20h14V7zM14 2v6h5M8 12h8m-8 4h5"/></svg><span>Propiedades físicas y ópticas<small>PDF · Módulo 02</small></span></a>
+          <a class="ig-file" href="docs/modulo-07-guia-basica.pdf" target="_blank" rel="noopener noreferrer"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H5v20h14V7zM14 2v6h5M8 12h8m-8 4h5"/></svg><span>Esmeraldas colombianas<small>PDF · Módulo 07</small></span></a>
+          <a class="ig-text-link" href="recursos.html">Ver todos los recursos <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        </section>
+        <section class="ig-box ig-support">
+          <h2><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 15v-3a9 9 0 0 1 18 0v3M3 13h4v7H5a2 2 0 0 1-2-2zm18 0h-4v7h2a2 2 0 0 0 2-2zM18 20c0 2-4 2-6 2"/></svg> Ayuda con el acceso</h2>
+          <p>La guía explica cómo abrir los materiales de Drive y entrar al aula.</p>
+          <a class="ig-button" href="guia.html"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 4 3c-1 .4-1 1-1 2m0 3h.01"/></svg> Guía de acceso</a>
+        </section>
+      </aside>
     </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     PRESENTACIÓN DEL CURSO
-===================================================== -->
-
-<main>
-
-
-<section
-    id="curso"
-    class="home-section">
-
-
-    <div class="section-container">
-
-
-        <div class="section-heading centered">
-
-
-            <div class="heading-icon gold">
-                ◇
-            </div>
-
-
-            <div>
-
-                <span>
-                    FORMACIÓN
-                </span>
-
-
-                <h2>
-                    Bienvenido al Curso de Gemología
-                </h2>
-
-            </div>
-
-
-        </div>
-
-
-
-        <div class="course-introduction">
-
-
-            <div class="course-introduction-text">
-
-
-                <p>
-
-                    El Curso de Gemología proporciona
-                    una introducción estructurada al estudio
-                    de las gemas, sus propiedades,
-                    características, identificación y
-                    valoración.
-
-                </p>
-
-
-                <p>
-
-                    El estudiante encontrará contenidos
-                    organizados en módulos que permiten
-                    avanzar progresivamente desde los
-                    fundamentos de la gemología hasta
-                    temas especializados como las
-                    esmeraldas colombianas.
-
-                </p>
-
-
-                <p>
-
-                    El campus también incorpora actividades,
-                    evaluaciones y recursos complementarios
-                    para apoyar el proceso de aprendizaje.
-
-                </p>
-
-
-            </div>
-
-
-
-            <div class="course-highlights">
-
-
-                <div class="highlight-card">
-
-                    <span>
-                        💎
-                    </span>
-
-                    <strong>
-                        Identificación
-                    </strong>
-
-                    <small>
-                        Reconocimiento de materiales
-                        gemológicos
-                    </small>
-
-                </div>
-
-
-
-                <div class="highlight-card">
-
-                    <span>
-                        🔬
-                    </span>
-
-                    <strong>
-                        Análisis
-                    </strong>
-
-                    <small>
-                        Propiedades e instrumentos
-                        gemológicos
-                    </small>
-
-                </div>
-
-
-
-                <div class="highlight-card">
-
-                    <span>
-                        💰
-                    </span>
-
-                    <strong>
-                        Valoración
-                    </strong>
-
-                    <small>
-                        Principios de tasación
-                        gemológica
-                    </small>
-
-                </div>
-
-
-            </div>
-
-
-        </div>
-
-
-    </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     PROGRESO DEL CURSO
-===================================================== -->
-
-<section
-    id="progreso"
-    class="home-section progress-section">
-
-
-    <div class="section-container">
-
-
-        <div class="section-heading">
-
-
-            <div class="heading-icon blue">
-                ◔
-            </div>
-
-
-            <div>
-
-                <span>
-                    SEGUIMIENTO ACADÉMICO
-                </span>
-
-
-                <h2>
-                    Progreso del curso
-                </h2>
-
-            </div>
-
-
-        </div>
-
-
-
-        <div class="course-status-card">
-
-
-            <div class="course-status-icon">
-                🎓
-            </div>
-
-
-
-            <div class="course-status-content">
-
-
-                <span>
-                    ESTADO DEL CURSO
-                </span>
-
-
-                <h3>
-                    Avance del estudiante
-                </h3>
-
-
-                <p>
-
-                    El progreso de lectura se guarda en este navegador al marcar cada módulo. No representa una calificación ni se sincroniza con Classroom.
-
-                </p>
-
-
-
-                <div class="general-progress-container">
-
-
-                    <div
-                        class="general-progress-information">
-
-                        <span>
-                            Progreso general
-                        </span>
-
-
-                        <strong
-                            class="general-progress-percentage">
-
-                            0%
-
-                        </strong>
-
-                    </div>
-
-
-
-                    <div
-                        class="general-progress-background">
-
-                        <div
-                            class="general-progress-bar">
-
-                        </div>
-
-                    </div>
-
-
-                </div>
-
-
-                <p class="completed-counter">
-
-                    Lecturas realizadas:
-
-                    <strong id="completedModules">
-                        0/8
-                    </strong>
-
-                </p>
-
-
-            </div>
-
-
-
-            <div class="course-status-progress">
-
-
-                <strong
-                    class="general-progress-percentage">
-
-                    0%
-
-                </strong>
-
-
-                <span>
-                    leído
-                </span>
-
-
-            </div>
-
-
-        </div>
-
-
-    </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     MÓDULOS
-===================================================== -->
-
-<section
-    id="modulos"
-    class="home-section modules-section">
-
-
-    <div class="section-container">
-
-
-        <div class="section-heading">
-
-
-            <div class="heading-icon gold">
-                ▤
-            </div>
-
-
-            <div>
-
-                <span>
-                    PLAN ACADÉMICO
-                </span>
-
-
-                <h2>
-                    Módulos del curso
-                </h2>
-
-            </div>
-
-
-        </div>
-
-
-
-        <p class="section-introduction">
-
-            El curso está compuesto por ocho módulos
-            organizados progresivamente para facilitar
-            el aprendizaje de los conceptos fundamentales
-            y especializados de la gemología.
-
-        </p>
-
-
-
-        <p class="emerald-image-note">Galería de esmeraldas · Imágenes ilustrativas generadas con IA.</p>
-<div class="modules-grid">
-
-
-
-            <!-- =================================================
-                 MÓDULO 01
-            ================================================== -->
-
-            <article class="module-card">
-
-
-                <div class="module-card-number">
-                    01
-                </div>
-
-
-                <div class="emerald-card-photo"><img src="img/emerald-rough-1200.webp" srcset="img/emerald-rough-600.webp 600w, img/emerald-rough-1200.webp 1200w" sizes="(max-width: 700px) 90vw, 50vw" width="1200" height="800" alt="Cristales verdes de esmeralda en una matriz mineral" loading="lazy" decoding="async"></div>
-
-
-                <span>
-                    MÓDULO 01
-                </span>
-
-
-                <h3>
-                    Identificación de gemas
-                </h3>
-
-
-                <p>
-
-                    Fundamentos para reconocer e identificar
-                    diferentes materiales gemológicos.
-
-                </p>
-
-
-                <a
-                    href="modulo-01.html"
-                    class="module-card-button">
-
-                    Ingresar al módulo
-
-                    <span>
-                        →
-                    </span>
-
-                </a>
-
-
-            </article>
-
-
-
-            <!-- =================================================
-                 MÓDULO 02
-            ================================================== -->
-
-            <article class="module-card">
-
-
-                <div class="module-card-number">
-                    02
-                </div>
-
-
-                <div class="emerald-card-photo"><img src="img/emerald-hero-1200.webp" srcset="img/emerald-hero-600.webp 600w, img/emerald-hero-1200.webp 1200w" sizes="(max-width: 700px) 90vw, 50vw" width="1200" height="800" alt="Esmeralda de corte rectangular sobre piedra oscura" loading="lazy" decoding="async"></div>
-
-
-                <span>
-                    MÓDULO 02
-                </span>
-
-
-                <h3>
-                    Propiedades físicas y ópticas
-                </h3>
-
-
-                <p>
-
-                    Estudio de las propiedades utilizadas
-                    para analizar materiales gemológicos.
-
-                </p>
-
-
-                <a
-                    href="modulo-02.html"
-                    class="module-card-button">
-
-                    Ingresar al módulo
-
-                    <span>
-                        →
-                    </span>
-
-                </a>
-
-
-            </article>
-
-
-
-            <!-- =================================================
-                 MÓDULO 03
-            ================================================== -->
-
-            <article class="module-card">
-
-
-                <div class="module-card-number">
-                    03
-                </div>
-
-
-                <div class="emerald-card-photo"><img src="img/emerald-lab-1200.webp" srcset="img/emerald-lab-600.webp 600w, img/emerald-lab-1200.webp 1200w" sizes="(max-width: 700px) 90vw, 50vw" width="1200" height="800" alt="Esmeralda tallada junto a una lupa gemológica" loading="lazy" decoding="async"></div>
-
-
-                <span>
-                    MÓDULO 03
-                </span>
-
-
-                <h3>
-                    Instrumentos gemológicos
-                </h3>
-
-
-                <p>
-
-                    Conocimiento y aplicación de instrumentos
-                    empleados en el análisis gemológico.
-
-                </p>
-
-
-                <a
-                    href="modulo-03.html"
-                    class="module-card-button">
-
-                    Ingresar al módulo
-
-                    <span>
-                        →
-                    </span>
-
-                </a>
-
-
-            </article>
-
-
-
-            <!-- =================================================
-                 MÓDULO 04
-            ================================================== -->
-
-            <article class="module-card">
-
-
-                <div class="module-card-number">
-                    04
-                </div>
-
-
-                <div class="emerald-card-photo"><img src="img/emerald-collection-1200.webp" srcset="img/emerald-collection-600.webp 600w, img/emerald-collection-1200.webp 1200w" sizes="(max-width: 700px) 90vw, 50vw" width="1200" height="800" alt="Esmeraldas con distintas formas de talla sobre pizarra oscura" loading="lazy" decoding="async"></div>
-
-
-                <span>
-                    MÓDULO 04
-                </span>
-
-
-                <h3>
-                    Diamantes, rubíes, zafiros,
-                    esmeraldas y perlas
-                </h3>
-
-
-                <p>
-
-                    Estudio de algunas de las principales
-                    gemas utilizadas en el ámbito gemológico.
-
-                </p>
-
-
-                <a
-                    href="modulo-04.html"
-                    class="module-card-button">
-
-                    Ingresar al módulo
-
-                    <span>
-                        →
-                    </span>
-
-                </a>
-
-
-            </article>
-
-
-
-            <!-- =================================================
-                 MÓDULO 05
-            ================================================== -->
-
-            <article class="module-card">
-
-
-                <div class="module-card-number">
-                    05
-                </div>
-
-
-                <div class="emerald-card-photo"><img src="img/emerald-classification-1200.webp" srcset="img/emerald-classification-600.webp 600w, img/emerald-classification-1200.webp 1200w" sizes="(max-width: 700px) 90vw, 50vw" width="1200" height="800" alt="Esmeralda tallada y cristal en bruto sobre terciopelo" loading="lazy" decoding="async"></div>
-
-
-                <span>
-                    MÓDULO 05
-                </span>
-
-
-                <h3>
-                    Gemas naturales, sintéticas,
-                    tratadas e imitaciones
-                </h3>
-
-
-                <p>
-
-                    Diferenciación y análisis de diferentes
-                    categorías de materiales gemológicos.
-
-                </p>
-
-
-                <a
-                    href="modulo-05.html"
-                    class="module-card-button">
-
-                    Ingresar al módulo
-
-                    <span>
-                        →
-                    </span>
-
-                </a>
-
-
-            </article>
-
-
-
-            <!-- =================================================
-                 MÓDULO 06
-            ================================================== -->
-
-            <article class="module-card">
-
-
-                <div class="module-card-number">
-                    06
-                </div>
-
-
-                <div class="emerald-card-photo"><img src="img/emerald-valuation-1200.webp" srcset="img/emerald-valuation-600.webp 600w, img/emerald-valuation-1200.webp 1200w" sizes="(max-width: 700px) 90vw, 50vw" width="1200" height="800" alt="Esmeralda sobre una balanza de valoración" loading="lazy" decoding="async"></div>
-
-
-                <span>
-                    MÓDULO 06
-                </span>
-
-
-                <h3>
-                    Tasación y valoración
-                </h3>
-
-
-                <p>
-
-                    Conceptos relacionados con la valoración
-                    y tasación de materiales gemológicos.
-
-                </p>
-
-
-                <a
-                    href="modulo-06.html"
-                    class="module-card-button">
-
-                    Ingresar al módulo
-
-                    <span>
-                        →
-                    </span>
-
-                </a>
-
-
-            </article>
-
-
-
-            <!-- =================================================
-                 MÓDULO 07
-            ================================================== -->
-
-            <article class="module-card emerald-card">
-
-
-                <div class="module-card-number">
-                    07
-                </div>
-
-
-                <div class="emerald-card-photo"><img src="img/emerald-colombia-1200.webp" srcset="img/emerald-colombia-600.webp 600w, img/emerald-colombia-1200.webp 1200w" sizes="(max-width: 700px) 90vw, 50vw" width="1200" height="800" alt="Cristal de esmeralda sobre calcita ante un paisaje andino ilustrativo" loading="lazy" decoding="async"></div>
-
-
-                <span>
-                    MÓDULO 07
-                </span>
-
-
-                <h3>
-                    Esmeraldas colombianas
-                </h3>
-
-
-                <p>
-
-                    Características, identificación y
-                    análisis de las esmeraldas colombianas.
-
-                </p>
-
-
-                <a
-                    href="modulo-07.html"
-                    class="module-card-button">
-
-                    Ingresar al módulo
-
-                    <span>
-                        →
-                    </span>
-
-                </a>
-
-
-            </article>
-
-
-
-            <!-- =================================================
-                 MÓDULO 08
-            ================================================== -->
-
-            <article class="module-card bonus-card-home">
-
-
-                <div class="module-card-number">
-                    08
-                </div>
-
-
-                <div class="emerald-card-photo"><img src="img/emerald-study-1200.webp" srcset="img/emerald-study-600.webp 600w, img/emerald-study-1200.webp 1200w" sizes="(max-width: 700px) 90vw, 50vw" width="1200" height="800" alt="Cuaderno de estudio junto a una colección de esmeraldas" loading="lazy" decoding="async"></div>
-
-
-                <span>
-                    MÓDULO 08
-                </span>
-
-
-                <h3>
-                    Bonos adicionales
-                </h3>
-
-
-                <p>
-
-                    Recursos complementarios, material
-                    adicional y contenidos de profundización.
-
-                </p>
-
-
-                <a
-                    href="modulo-08.html"
-                    class="module-card-button">
-
-                    Explorar bonos
-
-                    <span>
-                        →
-                    </span>
-
-                </a>
-
-
-            </article>
-
-
-        </div>
-
-
-    </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     RECURSOS
-===================================================== -->
-
-<section
-    id="recursos"
-    class="home-section resources-section">
-
-
-    <div class="section-container">
-
-
-        <div class="section-heading">
-
-
-            <div class="heading-icon blue">
-                ▣
-            </div>
-
-
-            <div>
-
-                <span>
-                    RECURSOS
-                </span>
-
-
-                <h2>
-                    Material de apoyo
-                </h2>
-
-            </div>
-
-
-        </div>
-
-
-
-        <div class="resources-home-grid">
-
-
-
-            <article class="home-resource-card">
-
-
-                <div class="home-resource-icon">
-                    📚
-                </div>
-
-
-                <h3>
-                    Material académico
-                </h3>
-
-
-                <p>
-
-                    Acceso organizado a los documentos
-                    y materiales del curso.
-
-                </p>
-
-
-                <a
-                    href="recursos.html">
-
-                    Ver recursos →
-
-                </a>
-
-
-            </article>
-
-
-
-            <article class="home-resource-card">
-
-
-                <div class="home-resource-icon">
-                    💎
-                </div>
-
-
-                <h3>
-                    Biblioteca gemológica
-                </h3>
-
-
-                <p>
-
-                    Material complementario para
-                    profundizar en gemología.
-
-                </p>
-
-
-                <a
-                    href="modulo-08.html#biblioteca">
-
-                    Abrir biblioteca →
-
-                </a>
-
-
-            </article>
-
-
-
-            <article class="home-resource-card">
-
-
-                <div class="home-resource-icon">
-                    ▶
-                </div>
-
-
-                <h3>
-                    Contenido audiovisual
-                </h3>
-
-
-                <p>
-
-                    Videos y recursos multimedia
-                    complementarios.
-
-                </p>
-
-
-                <a
-                    href="modulo-08.html#audiovisual">
-
-                    Ver contenido →
-
-                </a>
-
-
-            </article>
-
-
-        </div>
-
-
-    </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     EVALUACIONES
-===================================================== -->
-
-<section
-    id="evaluaciones"
-    class="home-section evaluation-section">
-
-
-    <div class="section-container">
-
-
-        <div class="evaluation-home-card">
-
-
-            <div class="evaluation-home-icon">
-                ☑
-            </div>
-
-
-            <div>
-
-
-                <span>
-                    EVALUACIÓN
-                </span>
-
-
-                <h2>
-                    Compruebe sus conocimientos
-                </h2>
-
-
-                <p>
-
-                    Después de estudiar los módulos,
-                    el estudiante podrá acceder a las
-                    evaluaciones correspondientes y
-                    consultar sus resultados.
-
-                </p>
-
-
-            </div>
-
-
-            <a
-                href="evaluaciones.html"
-                class="evaluation-button">
-
-                Ver evaluaciones
-
-                <span>
-                    →
-                </span>
-
-            </a>
-
-
-        </div>
-
-
-    </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     ACCESO RÁPIDO
-===================================================== -->
-
-<section class="home-section quick-access-section">
-
-
-    <div class="section-container">
-
-
-        <div class="section-heading centered">
-
-
-            <div class="heading-icon gold">
-                ◇
-            </div>
-
-
-            <div>
-
-                <span>
-                    ACCESO RÁPIDO
-                </span>
-
-
-                <h2>
-                    Continúe su aprendizaje
-                </h2>
-
-            </div>
-
-
-        </div>
-
-
-
-        <div class="quick-access-grid">
-
-
-            <a
-                href="modulo-01.html"
-                class="quick-access-card">
-
-                <strong>
-                    01
-                </strong>
-
-                <span>
-                    Comenzar desde el inicio
-                </span>
-
-                <small>
-                    Identificación de gemas →
-                </small>
-
-            </a>
-
-
-
-            <a
-                href="modulo-06.html"
-                class="quick-access-card">
-
-                <strong>
-                    06
-                </strong>
-
-                <span>
-                    Tasación
-                </span>
-
-                <small>
-                    Valorar materiales →
-                </small>
-
-            </a>
-
-
-
-            <a
-                href="modulo-07.html"
-                class="quick-access-card">
-
-                <strong>
-                    07
-                </strong>
-
-                <span>
-                    Esmeraldas colombianas
-                </span>
-
-                <small>
-                    Conocer el módulo →
-                </small>
-
-            </a>
-
-
-
-            <a
-                href="modulo-08.html"
-                class="quick-access-card">
-
-                <strong>
-                    08
-                </strong>
-
-                <span>
-                    Bonos adicionales
-                </span>
-
-                <small>
-                    Explorar recursos →
-                </small>
-
-            </a>
-
-
-        </div>
-
-
-    </div>
-
-</section>
-
-
-
-<!-- =====================================================
-     MENSAJE DE FINALIZACIÓN
-===================================================== -->
-
-<section
-    class="course-completion-home">
-
-    <div class="section-container">
-
-        <div
-            id="certificadoContainer"
-            class="course-completion-card">
-
-            <div class="completion-icon">
-                🎓
-            </div>
-
-            <span>
-                LECTURAS MARCADAS
-            </span>
-
-            <h2>
-                Recorrido de lectura registrado
-            </h2>
-
-            <p>
-                Se han marcado las ocho lecturas. Este registro personal no acredita aprobación ni genera un certificado.
-            </p>
-
-            <div class="completion-statistics">
-
-                <div>
-                    <strong>08</strong>
-                    <span>Módulos</span>
-                </div>
-
-                <div>
-                    <strong>100%</strong>
-                    <span>Progreso</span>
-                </div>
-
-                <div>
-                    <strong>✓</strong>
-                    <span>Completado</span>
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<section class="home-section"><div class="section-container"><div class="info-callout"><div><h2>Materiales del curso en Google Drive</h2><p>Directorio de materiales para estudiantes: información general, módulos, evaluaciones y recursos de apoyo.</p><a class="gold-button" href="recursos.html#carpetas-drive">Consultar carpetas →</a></div></div></div></section>
-
-<section class="home-section" aria-labelledby="classroom-heading"><div class="section-container"><div class="info-callout"><div><h2 id="classroom-heading">Aula del curso en Google Classroom</h2><p>El estudiante puede acceder al aula con la cuenta de Google inscrita en el curso. Los materiales de Drive también están disponibles en el directorio de recursos del campus.</p><a class="gold-button" href="https://classroom.google.com/c/ODY5NzM1NDYzODQ5" target="_blank" rel="noopener noreferrer">Abrir Google Classroom ↗</a></div></div></div></section>
-</main>
-
-
-
-<!-- =====================================================
-     FOOTER
-===================================================== -->
-
-<footer class="campus-footer">
-
-
-    <div class="footer-container">
-
-
-        <!-- MARCA -->
-
-        <div class="footer-brand">
-
-
-            <img
-                src="img/logo-iga.png?v=20261109"
-                alt="Instituto Gemológico de Antioquia">
-
-
-        </div>
-
-
-
-        <!-- INFORMACIÓN -->
-
-        <div class="footer-information">
-
-
-            <strong>
-                INSTITUTO GEMOLÓGICO DE ANTIOQUIA
-            </strong>
-
-
-            <p>
-                Curso de Gemología
-            </p>
-
-
-            <p>
-                Formación especializada en gemología
-            </p>
-
-
-        </div>
-
-
-
-        <!-- ENLACES -->
-
-        <div class="footer-links">
-
-
-            <strong>
-                Campus
-            </strong>
-
-
-            <a href="#curso">
-                Sobre el curso
-            </a>
-
-
-            <a href="#modulos">
-                Módulos
-            </a>
-
-
-            <a href="#recursos">
-                Recursos
-            </a>
-
-
-            <a href="#evaluaciones">
-                Evaluaciones
-            </a>
-
-
-        </div>
-
-
-
-        <!-- DERECHOS -->
-
-        <div class="footer-copy">
-
-
-            <p>
-                © 2026 Instituto Gemológico de Antioquia
-            </p>
-
-
-            <p>
-                Todos los derechos reservados
-            </p>
-
-
-        </div>
-
-
-    </div>
-
-
+  </main>
+</div>
+<footer class="ig-footer">
+  <div class="ig-footer-row">
+    <a href="index.html"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2 3 5v6q0 7 9 11 9-4 9-11V5zM8 12l3 3 5-6"/></svg><span><strong>Formación en gemología</strong>Instituto Gemológico de Antioquia</span></a>
+    <a href="index.html#modulos"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 9 6 3h12l4 6-10 12zM2 9h20M6 3l6 18L18 3M8 9l4-6 4 6"/></svg><span><strong>Estudio de las gemas</strong>Identificación, análisis y valoración.</span></a>
+    <a href="recursos.html"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-9 10 0 20 9-10 0-20M4 6q8 4 16 0M4 18q8-4 16 0"/></svg><span><strong>Acceso en línea</strong>Guías y recursos de los ocho módulos.</span></a>
+    <a href="evaluaciones.html"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 4H5v18h14V4h-4M9 2h6v4H9zM8 14l3 3 5-6"/></svg><span><strong>Autoevaluación</strong>Tres preguntas al final de cada módulo.</span></a>
+  </div>
+  <p>© 2026 Instituto Gemológico de Antioquia · Todos los derechos reservados</p>
 </footer>
-
-
-
-<!-- =====================================================
-     JAVASCRIPT
-===================================================== -->
-
-<script
-    src="script.js">
-</script>
-
-
+<script src="script.js"></script>
+<script src="campus.js?v=20261214"></script>
 </body>
-
 </html>

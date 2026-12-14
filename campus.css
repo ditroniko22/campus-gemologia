@@ -1,0 +1,400 @@
+/* Instituto Gemológico de Antioquia · navegación y portada */
+:root {
+    --navy: #031942;
+    --deep: #01102f;
+    --gold: #ffb522;
+    --teal: #107654;
+    --line: #e4e8ef;
+    --iga-blue: #123665;
+    --iga-blue-dark: #082451;
+    --iga-blue-deep: #03183e;
+    --iga-blue-light: #edf3fb;
+    --iga-gold: #b77e0e;
+    --bar-h: 76px;
+    --serif: Georgia, 'Times New Roman', serif;
+    --sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    --page: min(100%, 1860px);
+    --rail: clamp(202px, 16.1vw, 272px);
+    --pl: clamp(24px, 3.45vw, 64px);
+    --pr: clamp(24px, 2.6vw, 48px);
+    --panel: clamp(253px, 19.4vw, 330px);
+    --gutter: clamp(22px, 2.45vw, 44px);
+    --elevation: 0 2px 7px rgb(3 25 66 / 5%);
+}
+html {scroll-behavior:smooth; scroll-padding-top:calc(var(--bar-h) + 12px)}
+body {margin:0}
+body.ig-home {background:#f4f6fa; font:14px/1.45 var(--sans); color:var(--navy)}
+*, *::before, *::after {box-sizing:border-box}
+:is(.ig-home, .ig-top, .ig-lesson, .ig-footer) :where(a) {text-decoration:none; color:inherit}
+:is(.ig-home, .ig-top, .ig-lesson, .ig-footer) :where(h1,h2,h3,p,ul) {margin:0; padding:0}
+:is(.ig-home, .ig-top, .ig-lesson, .ig-footer) img {display:block}
+:is(.ig-home, .ig-top, .ig-lesson, .ig-footer, .ig-outline) :where(a,button,summary):focus-visible,
+.ig-skip:focus-visible {outline:3px solid #d89a16; outline-offset:3px; border-radius:4px}
+.ig-sr,.ig-skip:not(:focus) {position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap}
+.ig-skip:focus {position:fixed; inset:10px auto auto 14px; padding:12px; color:var(--navy); background:white; z-index:2100}
+.ig-icon {display:inline-block; flex:0 0 auto; height:1.35em; width:1.35em; vertical-align:middle}
+.ig-top {position:sticky; top:0; z-index:1500; color:var(--navy); background:#fff; box-shadow:0 1px 6px rgb(0 18 56 / 10%); font:500 14px/1.35 var(--sans)}
+.ig-header-row {width:var(--page); margin:auto; padding:0 clamp(18px,2.25vw,42px); display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:var(--bar-h)}
+.ig-brand {display:flex; align-items:center; gap:9px; flex-shrink:0}
+.ig-brand img {width:72px; height:72px}
+.ig-brand span {font:bold clamp(14px, 1vw,17px)/1.16 var(--serif); text-transform:uppercase; letter-spacing:.012em}
+.ig-brand small {display:block; font:500 11px/1.25 var(--sans); margin-top:3px; color:#495671; text-transform:none; letter-spacing:.035em}
+.ig-nav,.ig-nav a,.ig-tools,.ig-tools a,.ig-menu {display:flex; align-items:center}
+.ig-nav {gap:clamp(20px,2.3vw,40px)}
+.ig-nav a,.ig-tools a {gap:8px; min-height:40px; white-space:nowrap; position:relative}
+.ig-nav a:hover,.ig-nav .ig-current,.ig-nav [aria-current],.ig-tools a:hover {color:#153f82}
+.ig-nav :is(a:hover,.ig-current,[aria-current])::after {position:absolute; content:""; inset:auto 0 0; height:2px; background:var(--gold)}
+.ig-tools {gap:clamp(14px,1.55vw,27px)}
+.ig-tools a+a {padding-left:clamp(14px,1.55vw,27px); border-left:1px solid #d5dbe6}
+.ig-tools .ig-icon:first-child {height:22px; width:22px}
+.ig-tools .ig-icon:last-child {width:14px; height:14px}
+.ig-menu, .ig-nav .ig-mobile-link {display:none}
+
+/* Panel lateral y portada del curso */
+.ig-layout {width:var(--page); margin:auto; display:grid; grid-template-columns:var(--rail) minmax(0,1fr); background:#fff}
+.ig-layout main {min-width:0; background:#fff}
+.ig-side {padding:16px 0 clamp(32px,4vw,70px); display:flex; flex-direction:column; background:linear-gradient(150deg,#021333,#021a45 65%,#031b42); color:white}
+.ig-side nav {padding:0 8px 26px}
+.ig-side a {display:flex; min-height:43px; align-items:center; gap:13px; padding:9px clamp(10px,1vw,18px); font-weight:450; border-radius:5px}
+.ig-side a .ig-icon:last-child {margin-left:auto; width:14px; height:14px}
+.ig-side a:hover,.ig-side a[aria-current] {background:#010f2b; color:var(--gold)}
+.ig-feature {margin:auto 9.5% 0; overflow:hidden; padding-top:clamp(22px,1.75vw,32px); border:1px solid rgb(255 211 126 / 40%); border-radius:6px; background:linear-gradient(150deg,#02173f,#00132f 66%); position:relative}
+.ig-feature strong,.ig-feature p {display:block; margin:0 10%; position:relative; z-index:1}
+.ig-feature strong {font:normal clamp(14px,1.14vw,20px)/1.35 var(--serif); text-transform:uppercase}
+.ig-feature strong::after {content:""; display:block; width:46px; height:2px; margin:15px 0; background:var(--gold)}
+.ig-feature p {font-size:clamp(12px,.84vw,14px); line-height:1.55; color:#f0f4fb}
+.ig-feature img {width:100%; height:auto; margin-top:6px; mask-image:linear-gradient(transparent,#000 12%)}
+.ig-hero {position:relative; isolation:isolate; overflow:hidden; padding:24px var(--pr) 20px var(--pl); min-height:clamp(300px,19.85vw,350px); display:grid; align-items:center; grid-template-columns:minmax(0, 1fr) var(--panel); gap:var(--gutter); color:#fff; background:linear-gradient(130deg,#010e2a,#04183e 80%,#061734)}
+.ig-art {position:absolute; z-index:-1; inset:0 calc(var(--pr) + var(--panel) - 8px) 0 0; background:linear-gradient(112deg,#010b25 0%,#011036 43%,#031330 64%,#00102c)}
+.ig-art::before,.ig-art::after {content:""; position:absolute; inset:0 0 0 auto; height:100%}
+/* Los dos fragmentos contiguos de la foto comparten la misma escala. */
+.ig-art::before {aspect-ratio:493/303; background:top left / 32.05% 75.58% no-repeat url("img/destellos.png"); opacity:.95; mask-image:linear-gradient(to right,transparent,#000 25%),linear-gradient(#000 53%,transparent 75.5%); mask-composite:intersect}
+.ig-art::after {aspect-ratio:351/303; background:center / cover no-repeat url("img/zafiro.png"); mask-image:linear-gradient(to right,transparent,#000 4.4%,#000 96%,transparent),linear-gradient(45deg,transparent 1%,#000 21%); mask-composite:intersect}
+.ig-intro {position:relative; width:min(67%,600px); padding:4px 0 10px; text-shadow:0 1px 4px #0006}
+.ig-kicker {display:flex; align-items:center; gap:24px; color:var(--gold); font:600 clamp(13px,1vw,16px)/1.3 var(--serif); text-transform:uppercase; letter-spacing:.03em}
+.ig-kicker .ig-icon {width:26px; height:26px; stroke-width:1.3}
+.ig-intro h1 {font:normal clamp(47px,4.55vw,82px)/1.04 var(--serif); text-transform:uppercase; letter-spacing:-.025em; margin:6px 0 2px}
+.ig-tagline {text-transform:uppercase; color:var(--gold); font:500 clamp(19px,1.5vw,28px)/1.3 var(--serif); letter-spacing:.04em}
+.ig-description {font-size:clamp(14px,.97vw,17px); line-height:1.45; max-width:390px; margin-top:10px}
+.ig-facts {display:flex; list-style:none; gap:0; align-items:center; margin-top:24px}
+.ig-facts li {display:flex; align-items:center; gap:clamp(7px,.75vw,14px); font-size:clamp(11px,.78vw,13px); line-height:1.3; font-weight:500; white-space:nowrap}
+.ig-facts li+li {border-left:1px solid #ffffff40; padding-left:clamp(12px,1.38vw,26px); margin-left:clamp(12px,1.38vw,26px)}
+.ig-facts .ig-icon {width:clamp(26px,2.05vw,35px); height:clamp(26px,2.05vw,35px); color:var(--gold); stroke-width:1.35}
+.ig-access {background:white; color:var(--navy); padding:19px 9%; text-align:center; border-radius:9px; box-shadow:0 5px 19px #0003; display:flex; align-items:center; flex-direction:column; justify-content:center; gap:12px; min-height:100%}
+.ig-access>.ig-icon {width:41px; height:41px; stroke-width:1.6; color:var(--teal)}
+.ig-access h2 {font-size:18px; text-transform:uppercase; font-weight:650; line-height:1.27}
+.ig-access p {font-size:13px; line-height:1.5; max-width:235px}
+.ig-button,.ig-text-link {display:inline-flex; align-items:center; justify-content:center; gap:8px; font-weight:500}
+.ig-button {background:var(--navy); color:white; font-size:13px; min-height:36px; padding:8px 18px; border-radius:5px; text-align:center; line-height:1.35; box-shadow:0 2px 5px #00164216; transition:background .18s}
+.ig-button:hover {background:#103773}
+.ig-button .ig-icon {width:16px; height:16px}
+.ig-text-link {font-size:12.5px; color:#0b418c; line-height:1.45}
+.ig-text-link:hover,.ig-file:hover span {text-decoration:underline; text-underline-offset:3px}
+.ig-text-link .ig-icon {width:15px; height:15px}
+.ig-access .ig-button {width:100%; min-height:41px; text-transform:uppercase; font-size:14px; margin-top:3px}
+
+/* Índice de ocho módulos */
+.ig-content {display:grid; grid-template-columns:minmax(0,1fr) var(--panel); align-items:start; gap:var(--gutter); padding:22px var(--pr) 22px var(--pl)}
+.ig-section-title, .ig-box h2 {display:flex; align-items:center; text-transform:uppercase; gap:10px; font-size:15px; font-weight:650; line-height:1.25}
+.ig-section-title {margin:0 0 22px; position:relative}
+.ig-section-title .ig-icon {width:22px; height:22px}
+.ig-section-title::after {position:absolute; content:""; bottom:-5px; left:0; width:22px; height:2px; background:#df930d}
+.ig-cards {display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:clamp(14px,1.15vw,22px) clamp(14px,1.48vw,26px)}
+.ig-card {display:flex; flex-direction:column; background:white; border:1px solid var(--line); border-radius:9px; overflow:hidden; box-shadow:var(--elevation); transition:border-color .18s, box-shadow .18s, transform .18s}
+.ig-card:hover {border-color:#bc8e2e; transform:translateY(-2px); box-shadow:0 6px 14px #04173716}
+.ig-card img {width:100%; aspect-ratio:2.24; height:auto; object-fit:cover}
+.ig-card-body {display:flex; flex:1; flex-direction:column; padding:8px clamp(8px,.68vw,13px) 9px; gap:8px}
+.ig-card h3 {display:flex; align-items:flex-start; gap:8px; font-size:clamp(12px,.856vw,15.5px); font-weight:650; line-height:1.24; text-wrap:pretty}
+.ig-card h3 span {display:grid; place-items:center; flex:0 0 26px; height:26px; border-radius:50%; background:var(--navy); color:white; font-size:11.5px; font-weight:600}
+.ig-card p {line-height:1.42; font-size:clamp(11.5px,.765vw,14px); color:#192b4b}
+.ig-read {margin-top:auto; display:flex; gap:12px; align-items:center; font-size:11px; font-variant-numeric:tabular-nums}
+.ig-track {flex:1; background:#f1e4c8; border-radius:2px; height:3px}
+.ig-done .ig-track {background:#db9312}
+.ig-all {margin-top:14px; text-align:center}
+.ig-all .ig-button {min-width:210px}
+.ig-panels {display:grid; gap:12px}
+.ig-box {padding:15px clamp(14px,1.16vw,23px); border:1px solid var(--line); border-radius:8px; box-shadow:var(--elevation); background:white}
+.ig-box h2 {font-size:clamp(12.5px,.85vw,15px); margin-bottom:14px}
+.ig-box h2 .ig-icon {width:20px; height:20px}
+.ig-box p {font-size:12.5px; line-height:1.45}
+.ig-box .ig-button {font-size:12px; padding:7px 14px; min-height:32px; margin-top:11px}
+.ig-stats {display:flex; align-items:flex-start; gap:clamp(12px,1.15vw,24px)}
+.ig-stats p+p {font-size:11.5px; color:#40516c; margin-top:3px}
+.ig-ring {--leido:0%; display:grid; place-items:center; position:relative; width:clamp(72px,5.27vw,96px); aspect-ratio:1; flex:none; border-radius:50%; background:conic-gradient(var(--teal) var(--leido),#e1ede9 0)}
+.ig-ring::before {content:""; position:absolute; inset:6px; background:white; border-radius:50%}
+.ig-ring strong {position:relative; font-size:clamp(18px,1.3vw,22px); font-weight:600; font-variant-numeric:tabular-nums}
+#certificadoContainer {color:var(--teal); margin-top:9px}
+.ig-file {display:flex; align-items:flex-start; gap:10px; font-size:12px; line-height:1.35; margin-bottom:12px}
+.ig-file .ig-icon {height:17px; width:17px}
+.ig-file small {display:block; font-size:10px; margin-top:2px; color:#526079}
+.ig-box .ig-text-link {font-size:11.5px; gap:5px}
+.ig-support h2 {margin-bottom:9px}
+.ig-footer {font:12px/1.5 var(--sans); background:#021942; color:white; border-top:1px solid #aa8e52}
+.ig-footer-row {width:min(90%,1500px); margin:auto; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:4%; padding:22px 0 18px}
+.ig-footer-row a {display:flex; gap:16px; align-items:flex-start; justify-content:center}
+.ig-footer-row a:hover strong {color:var(--gold)}
+.ig-footer-row .ig-icon {width:36px; height:36px; color:var(--gold); stroke-width:1.3}
+.ig-footer-row span {max-width:210px; color:#e3ecfb}
+.ig-footer-row strong {display:block; color:white; font-size:13px; font-weight:600; text-transform:uppercase; margin-bottom:1px}
+.ig-footer p {text-align:center; font-size:11px; color:#ccd5e5; padding:9px 12px 13px; border-top:1px solid #ffffff24}
+
+/* Páginas de estudio */
+.breadcrumb {width:min(1300px,92%); flex-wrap:wrap; font:500 12px/1.4 var(--sans)}
+.ig-lesson {background:radial-gradient(ellipse at 84% 100%,#113665 0%,transparent 63%),linear-gradient(105deg,#010f2a,#041e49); color:white; font:15px/1.55 var(--sans)}
+.ig-lesson-row {display:grid; grid-template-columns:minmax(0,1fr) clamp(256px,24vw,331px); gap:clamp(32px,6vw,100px); align-items:center; width:min(1300px,92%); margin:auto; padding:clamp(26px,2.8vw,48px) 0}
+.ig-lesson .ig-kicker {font:600 13px/1.4 var(--sans); gap:10px; letter-spacing:.06em; flex-wrap:wrap}
+.ig-kicker span {display:inline-flex; gap:8px; padding-left:18px; margin-left:8px; border-left:1px solid #ffffff62; text-transform:none; color:#f5f7fa; font-weight:450; letter-spacing:normal}
+.ig-kicker span svg.ig-icon {height:18px; width:18px}
+.ig-lesson h1 {font:normal clamp(35px,3.4vw,58px)/1.08 var(--serif); margin:14px 0; letter-spacing:-.018em; text-wrap:balance}
+.ig-lesson-text p {font-size:clamp(14px,1.05vw,17px); color:#edf3ff; max-width:720px}
+.ig-actions {display:flex; gap:12px; margin-top:22px; flex-wrap:wrap}
+.ig-actions .ig-button {background:transparent; color:white; border:1px solid #d3dced; font-weight:600; font-size:14px; min-height:42px}
+.ig-actions .ig-button:first-child {background:var(--gold); border-color:var(--gold); color:var(--deep)}
+.ig-actions .ig-button:hover {background:white; color:var(--navy); border-color:#fff}
+.ig-lesson-photo {border-radius:10px; overflow:hidden; border:1px solid #ffffff60; background:var(--navy); box-shadow:0 6px 20px #0002}
+.ig-lesson-photo img {width:100%; height:auto}
+.ig-lesson-photo #progreso {padding:12px 16px; font-size:13px; font-weight:550}
+.ig-lesson-photo #progreso>div:first-child {display:flex; align-items:center; justify-content:space-between}
+.ig-lesson-photo p {font-size:11.5px; color:#d0dced; font-weight:400; line-height:1.4}
+.ig-meter {margin:7px 0 9px; height:4px; border-radius:3px; background:#647999}
+.ig-meter span {display:block; width:0; height:100%; background:var(--gold); border-radius:inherit}
+.campus-layout {grid-template-columns:260px minmax(0,1fr); width:min(1300px,92%); gap:26px; padding:30px 0 50px}
+.campus-sidebar {background:var(--navy); color:white; padding:12px; top:calc(var(--bar-h) + 15px); max-height:calc(100vh - var(--bar-h) - 32px); overflow:auto; font:14px/1.42 var(--sans); border:none; scrollbar-width:thin; scrollbar-color:#44628b var(--navy)}
+.ig-outline summary {padding:10px 6px; font-size:12px; cursor:pointer; text-transform:uppercase; color:var(--gold); font-weight:600; letter-spacing:.04em}
+.ig-outline+.ig-outline {border-top:1px solid #ffffff38; margin-top:6px; padding-top:6px}
+.ig-outline .sidebar-item,.ig-outline .course-module {color:#f6f9ff; font-size:13px; padding:8px 9px; align-items:flex-start; gap:10px}
+.ig-outline .ig-icon {width:14px}
+.ig-outline .course-module span {color:var(--gold); font-weight:600; min-width:20px}
+.ig-outline :is(.sidebar-item,.course-module):hover, .ig-outline [aria-current] {background:var(--deep); color:var(--gold)}
+.academic-text p {color:#41516a}
+.academic-section {margin-bottom:24px; border-radius:10px}
+.module-quiz {scroll-margin-top:0; background:#f1f6fc; border-color:#d1ddeb; color:var(--navy)}
+.module-quiz .quiz-eyebrow,.module-quiz .quiz-note {color:#324d73}
+.module-quiz .quiz-submit {background:var(--navy); border-color:var(--navy)}
+.module-quiz .quiz-reset {color:var(--navy); border-color:var(--navy)}
+.iga-drive-directory {scroll-margin-top:0}
+@media (max-width:1400px) {
+    :root {--pl:2.2vw; --pr:2vw; --gutter:1.8vw; --rail:15.5vw}
+    .ig-side a {font-size:13px; gap:10px}
+    .ig-feature strong {font-size:1.12vw}
+    .ig-hero {min-height:288px}
+    .ig-card-body {padding:8px; gap:7px}
+    .ig-card h3 {gap:6px; font-size:12px}
+    .ig-card h3 span {height:23px; flex-basis:23px; font-size:11px}
+    .ig-cards {gap:15px}
+}
+@media (max-width:1230px) {
+    :root {--rail:181px; --panel:234px; --pl:22px; --pr:22px; --gutter:18px}
+    .ig-nav {gap:18px}
+    .ig-top {font-size:13px}
+    .ig-tools .ig-status span {display:none}
+    .ig-hero {min-height:269px; padding-top:17px; padding-bottom:17px}
+    .ig-facts li+li {padding-left:10px; margin-left:10px}
+    .ig-facts li {gap:6px}
+    .ig-facts .ig-icon {width:22px; height:22px}
+    .ig-description {max-width:320px}
+    .ig-art::before {right:30%; width:34%; background-size:100% 100%; mask-image:linear-gradient(to right,transparent,#000 65%); opacity:.76}
+    .ig-art::after {width:46%; background-size:cover; background-position:30% center; mask-image:linear-gradient(to right,transparent,#000 23%,#000 96%,transparent)}
+    .ig-access {gap:10px; padding:15px}
+    .ig-access h2 {font-size:17px}
+    .ig-feature {margin-inline:12px}
+    .ig-feature strong {font-size:14px}
+    .ig-side a {padding:10px 7px; gap:8px}
+    .ig-box {padding:15px 12px}
+    .ig-stats {gap:10px}
+    .ig-cards {gap:12px}
+    .ig-card h3 {display:block}
+    .ig-card h3 span {display:inline-grid; width:23px; margin-right:6px; vertical-align:middle}
+}
+@media (max-width:1120px) {
+    .ig-layout {display:block}
+    .ig-side {display:none}
+    .ig-tools .ig-status span {display:none}
+    .ig-hero {min-height:285px}
+    .ig-card h3 {display:flex}
+    .ig-card h3 span {display:grid; margin:0}
+    .ig-art::after {width:44%; background-position:right center}
+    .ig-lesson-row {gap:32px}
+    .campus-layout {gap:20px; grid-template-columns:220px minmax(0,1fr)}
+    .ig-footer-row {width:94%; gap:2%}
+    .ig-footer-row a {gap:10px}
+    .ig-footer-row strong {font-size:12px}
+    .ig-footer-row .ig-icon {width:29px; height:29px}
+}
+@media (max-width:1000px) {
+    .ig-header-row {gap:15px; padding-inline:15px}
+    .ig-nav {gap:15px}
+    .ig-tools .ig-room span,.ig-tools .ig-room .ig-icon:last-child {display:none}
+    .ig-cards {gap:14px}
+    .ig-content {display:block}
+    .ig-panels {grid-template-columns:repeat(3,minmax(0,1fr)); margin-top:22px}
+    .ig-card h3 {font-size:13px}
+    .ig-card p {font-size:12.5px}
+    .ig-card-body {padding:10px}
+    .ig-hero {min-height:260px}
+    .ig-intro h1 {font-size:46px}
+    .ig-art::after {background-position:28% center; width:46%}
+    .ig-facts li {display:block; text-align:center; min-width:64px}
+    .ig-facts .ig-icon {margin:0 auto 6px; display:block}
+    .ig-facts li span {white-space:normal; display:block; width:70px}
+    .ig-facts {margin-top:16px}
+    .ig-facts li+li {padding-left:9px; margin-left:9px}
+}
+@media (max-width:900px) {
+    :root {--bar-h:68px}
+    .ig-brand img {height:64px; width:64px}
+    .ig-brand {margin-right:auto; gap:6px}
+    .ig-header-row {gap:15px}
+    .ig-top {font-size:14px}
+    .ig-tools .ig-room span {display:inline}
+    .ig-js .ig-menu {display:flex; align-items:center; justify-content:center; padding:6px; cursor:pointer; border:0; background:white; color:var(--navy); font-size:19px; width:40px; height:44px; order:3}
+    .ig-nav {display:flex; flex-wrap:wrap; order:4; gap:2px 18px; padding-bottom:12px}
+    .ig-nav .ig-mobile-link {display:flex}
+    html:not(.ig-js) .ig-header-row {flex-wrap:wrap}
+    html:not(.ig-js) .ig-top {position:relative}
+    .ig-js .ig-nav {display:none; position:absolute; top:100%; right:0; width:min(100%, 360px); background:white; padding:8px 20px 16px; max-height:calc(100dvh - var(--bar-h)); overflow:auto; box-shadow:0 14px 18px #030c2224}
+    .ig-js .ig-open {display:block}
+    .ig-js .ig-open a {min-height:46px}
+    .ig-hero {padding-block:18px}
+    .ig-intro {width:73%}
+    .ig-intro h1 {font-size:clamp(35px,5vw,46px)}
+    .ig-description {font-size:13px; width:85%}
+    .ig-tagline {font-size:17px}
+    .ig-facts li+li {padding-left:6px; margin-left:6px}
+    .ig-art::after {width:48%; background-position:32% center}
+    .ig-lesson-row {width:93%; gap:26px}
+    .campus-layout {grid-template-columns:minmax(0,1fr); padding:18px 0; width:94%; gap:16px}
+    .campus-sidebar {position:static; max-height:none; width:100%; padding:5px 14px}
+    .ig-outline+.ig-outline {padding-top:0; margin-top:0}
+    .ig-outline summary {padding:12px 4px}
+    .ig-footer-row {grid-template-columns:repeat(2,minmax(0,1fr)); width:88%; gap:20px}
+    .ig-footer-row a {justify-content:flex-start}
+    .ig-box .ig-button {min-height:38px}
+}
+@media (max-width:800px) {
+    :root {--pl:4vw; --pr:4vw; --gutter:18px}
+    .ig-hero {display:block; padding:24px var(--pr) 18px}
+    .ig-intro {width:64%; padding:0}
+    .ig-intro h1 {font-size:clamp(37px,6.5vw,51px)}
+    .ig-description {font-size:14px}
+    .ig-art {inset:0 0 65px 0}
+    .ig-art::after {width:46%; background-size:auto 100%; background-position:27% 30%}
+    .ig-facts li {display:flex; text-align:left}
+    .ig-facts li span {width:auto; white-space:nowrap}
+    .ig-facts li+li {padding-left:9px; margin-left:9px}
+    .ig-access {min-height:0; flex-direction:row; gap:18px; margin-top:22px; padding:12px 16px; justify-content:space-between}
+    .ig-access h2,.ig-access p {display:none}
+    .ig-access>.ig-icon {height:26px; width:26px}
+    .ig-access .ig-button {margin:0 auto 0 0; width:auto; flex:1; max-width:46%; font-size:13px}
+    .ig-access .ig-text-link {flex:1}
+    .ig-cards {grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+    .ig-card-body {padding:12px; gap:9px}
+    .ig-card h3 {font-size:15px; gap:9px}
+    .ig-card p {font-size:13.5px}
+    .ig-card h3 span {flex-basis:26px; height:26px}
+    .ig-panels {grid-template-columns:1fr 1fr}
+    .ig-support {grid-column:1/-1}
+    .ig-box {padding:18px}
+    .ig-lesson-row {grid-template-columns:minmax(0,1fr) 228px; gap:22px}
+    .ig-lesson h1 {font-size:32px}
+    .ig-actions .ig-button {font-size:13px; padding-inline:11px}
+    .ig-lesson .ig-kicker {font-size:12px; gap:7px}
+}
+@media (max-width:650px) {
+    .ig-lesson-row {display:flex; flex-direction:column; align-items:stretch; width:90%; padding:22px 0 24px; gap:18px}
+    .ig-lesson-photo {width:min(100%,360px); margin:auto}
+    .ig-lesson h1 {font-size:clamp(29px,6.8vw,36px); margin:10px 0 12px}
+    .ig-lesson .ig-kicker span {margin-left:4px; padding-left:10px}
+    .ig-lesson-text p {font-size:14px}
+    .ig-actions {gap:9px; margin-top:16px}
+    .ig-actions .ig-button {min-height:44px}
+    .ig-actions .ig-icon {width:15px}
+    .ig-actions .ig-button {padding-inline:9px}
+    .ig-lesson-photo #progreso {padding:10px 14px}
+    .ig-lesson-photo img {margin:auto}
+    .ig-header-row {gap:8px; padding:0 12px}
+    .ig-tools {gap:10px}
+    .ig-tools .ig-room span {display:none}
+    .ig-tools a+a {padding-left:10px}
+    .ig-hero {padding-top:22px}
+    .ig-kicker {gap:12px}
+    .ig-intro {width:100%}
+    .ig-art {inset:0 0 auto auto; height:210px; width:100%; mask-image:linear-gradient(#000 76%,transparent)}
+    .ig-art::after {width:49%; background-size:auto 100%; background-position:26% center; mask-image:linear-gradient(to right,transparent 0%,#000 38%)}
+    .ig-art::before {opacity:.36}
+    .ig-intro h1 {font-size:clamp(30px,6.75vw,42px)}
+    .ig-tagline {font-size:clamp(14px,3vw,18px)}
+    .ig-description {max-width:56%; font-size:13px; margin-top:12px}
+    .ig-facts {margin-top:24px; justify-content:space-between}
+    .ig-facts li {gap:7px; flex:1; justify-content:center; font-size:11px}
+    .ig-facts li+li {margin-left:0; padding:0}
+    .ig-facts .ig-icon {margin:0}
+    .ig-access {gap:12px; padding:10px}
+    .ig-access>.ig-icon {display:none}
+    .ig-access .ig-button {font-size:12px; padding:10px 8px; min-height:44px; max-width:50%}
+    .ig-access .ig-text-link {font-size:12px; gap:5px}
+    .ig-content {padding-top:20px}
+    .ig-section-title {font-size:14px; margin-bottom:18px}
+    .ig-card h3 {font-size:13.5px; gap:6px}
+    .ig-card h3 span {flex-basis:23px; height:23px}
+    .ig-card-body {padding:10px}
+    .ig-card p {font-size:12.5px}
+    .ig-cards {gap:14px 12px}
+    .ig-panels {grid-template-columns:1fr}
+    .ig-stats {gap:20px}
+    .ig-box p,.ig-file,.ig-box h2,.ig-box .ig-text-link {font-size:14px}
+    .ig-stats p+p,.ig-file small {font-size:12px}
+    .ig-box .ig-button, .ig-all .ig-button {min-height:43px; font-size:13px}
+    .ig-footer-row {width:90%; gap:18px}
+    .ig-footer-row a {display:block; line-height:1.45}
+    .ig-footer-row .ig-icon {margin-bottom:8px}
+    .ig-footer-row strong {margin-bottom:4px}
+    .ig-footer p {font-size:10px}
+    .ig-footer-row span {display:block}
+    .academic-section {padding:18px; overflow-wrap:anywhere}
+    .module-quiz {padding:16px}
+    .breadcrumb {padding:11px 0; gap:6px; font-size:11px}
+}
+@media (max-width:480px) {
+    :root {--bar-h:62px}
+    .ig-brand img {width:56px; height:56px}
+    .ig-brand {gap:4px}
+    .ig-brand span {font-size:12px; letter-spacing:0}
+    .ig-brand small {font-size:10px}
+    .ig-tools {gap:6px}
+    .ig-tools a {justify-content:center; min-width:33px}
+    .ig-tools a+a {padding-left:7px}
+    .ig-header-row {gap:5px; padding:0 8px}
+    .ig-art {height:193px}
+    .ig-art::after {width:47%; background-position:30% center}
+    .ig-facts li {display:flex; flex-direction:column; text-align:center; gap:5px; font-size:11.5px}
+    .ig-intro h1 {font-size:7.5vw}
+    .ig-tagline {letter-spacing:.015em; font-size:3.65vw}
+    .ig-description {max-width:60%; line-height:1.43}
+    .ig-card h3 {display:block; font-size:13.5px; line-height:1.3}
+    .ig-card h3 span {display:inline-grid; width:22px; height:22px; vertical-align:middle; margin:0 5px 2px 0}
+    .ig-card-body {padding:9px; gap:7px}
+    .ig-card p {font-size:12.5px}
+    .ig-read {font-size:11px; gap:8px}
+    .ig-cards {gap:12px 10px}
+    .ig-access {margin-top:18px}
+    .ig-kicker {font-size:12px}
+    .ig-kicker .ig-icon {height:21px; width:21px}
+}
+@media (max-width:365px) {
+    .ig-brand span {font-size:11px}
+    .ig-tools {gap:3px}
+    .ig-tools .ig-status {display:none}
+    .ig-access {gap:6px; padding:8px}
+    .ig-access .ig-button {font-size:11px}
+    .ig-cards {grid-template-columns:1fr}
+    .ig-card-body {padding:13px}
+    .ig-card h3 {font-size:15px}
+    .ig-card p {font-size:13px}
+    .ig-lesson .ig-actions {display:grid; grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce) {
+    html {scroll-behavior:auto}
+    .ig-card,.ig-button {transition:none}
+    .ig-card:hover {transform:none}
+}

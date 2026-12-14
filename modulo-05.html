@@ -21,6 +21,8 @@
         rel="stylesheet"
         href="estilos.css?v=quiz-1">
 
+    <meta name="theme-color" content="#03183d">
+    <link rel="stylesheet" href="campus.css?v=20261214">
 </head>
 
 
@@ -31,113 +33,29 @@
      HEADER
 ===================================================== -->
 
-<header class="campus-header">
-
-    <div class="header-container">
-
-
-        <a
-            href="index.html"
-            class="brand">
-
-            <img
-                src="img/logo-iga.png?v=20261109"
-                alt="Instituto Gemológico de Antioquia"
-                class="brand-logo">
-
-        </a>
-
-
-
-        <nav class="main-navigation" id="navegacion-principal" aria-label="Navegación principal">
-<a href="guia.html">Guía de acceso</a>
-            <a href="https://classroom.google.com/c/ODY5NzM1NDYzODQ5" target="_blank" rel="noopener noreferrer">Classroom ↗</a>
-            <a href="recursos.html#carpetas-drive">Carpetas de Drive</a>
-
-
-            <a href="index.html">
-
-                <span class="nav-icon">
-                    ⌂
-                </span>
-
-                Inicio
-
-            </a>
-
-
-            <a href="index.html#curso">
-
-                <span class="nav-icon">
-                    ◇
-                </span>
-
-                Curso
-
-            </a>
-
-
-            <a
-                href="index.html#modulos"
-                class="nav-active">
-
-                <span class="nav-icon">
-                    ▤
-                </span>
-
-                Módulos
-
-            </a>
-
-
-            <a href="recursos.html">
-
-                <span class="nav-icon">
-                    ▣
-                </span>
-
-                Recursos
-
-            </a>
-
-
-            <a href="evaluaciones.html">
-
-                <span class="nav-icon">
-                    ☑
-                </span>
-
-                Evaluaciones
-
-            </a>
-
-
-            <a href="#progreso">
-
-                <span class="nav-icon">
-                    ◔
-                </span>
-
-                Mi progreso
-
-            </a>
-
-
-        </nav>
-
-
-
-        <button
-            class="mobile-menu-button" type="button" aria-label="Abrir menú" aria-controls="navegacion-principal" aria-expanded="false"
-            onclick="toggleMenu()">
-
-            ☰
-
-        </button>
-
-
+<a class="ig-skip" href="#contenido-principal">Saltar al contenido</a>
+<header class="ig-top">
+  <div class="ig-header-row">
+    <a class="ig-brand" href="index.html" aria-label="Instituto Gemológico de Antioquia, inicio">
+      <img src="img/logo-iga.png?v=20261109" width="72" height="72" alt="Instituto Gemológico de Antioquia">
+      <span>Instituto Gemológico<br>de Antioquia<small>Campus virtual</small></span>
+    </a>
+    <button class="ig-menu" type="button" aria-expanded="false" aria-controls="navegacion-principal" aria-label="Menú de navegación"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <nav id="navegacion-principal" class="ig-nav" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="index.html#modulos" class="ig-current">Módulos</a>
+      <a href="recursos.html">Recursos</a>
+      <a href="evaluaciones.html">Evaluaciones</a>
+      <a href="guia.html">Guía de acceso</a>
+      <a class="ig-mobile-link" href="recursos.html#carpetas-drive">Carpetas de Drive</a>
+      <a class="ig-mobile-link" href="recursos.html#guias-pdf">Guías en PDF</a>
+      <a class="ig-mobile-link" href="https://classroom.google.com/w/ODY5NzM1NDYzODQ5/t/all" target="_blank" rel="noopener noreferrer">Trabajo de clase <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3h7v7m0-7L11 13m-1-8H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/></svg></a>
+    </nav>
+    <div class="ig-tools">
+      <a class="ig-status" href="index.html#progreso" aria-label="Mi progreso"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 21h20M5 17v-5h2v5zM11 17V8h2v9zM17 17V3h2v14z"/></svg><span>Mi progreso</span></a>
+      <a class="ig-room" href="https://classroom.google.com/c/ODY5NzM1NDYzODQ5" target="_blank" rel="noopener noreferrer" aria-label="Abrir Google Classroom"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 9 12 4l11 5-11 5zM5 11v6q7 6 14 0v-6m3-1v9"/></svg><span>Classroom</span><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3h7v7m0-7L11 13m-1-8H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/></svg></a>
     </div>
-
+  </div>
 </header>
 
 
@@ -186,153 +104,27 @@
      CABECERA DEL MÓDULO
 ===================================================== -->
 
-<section class="module-header emerald-module-header"><div class="emerald-module-layout">
-
-    <div class="module-header-content">
-
-
-        <p><a href="#guia-pdf" class="gold-button">Guía básica en PDF ↓</a></p>
-<span class="module-course-label">
-            CURSO DE GEMOLOGÍA
-        </span>
-
-
-        <div class="module-title-number">
-
-            MÓDULO 05 DE 08
-
-        </div>
-
-
-        <h1>
-            Gemas naturales, sintéticas, tratadas e imitaciones
-        </h1>
-
-
-        <p class="module-subtitle">
-
-            Reconocimiento y diferenciación de materiales
-            gemológicos naturales, sintéticos, tratados
-            e imitaciones mediante criterios de observación
-            y análisis.
-
-        </p>
-
-
-
-        <!-- INFORMACIÓN -->
-
-        <div class="module-meta">
-
-
-            <div class="meta-item">
-
-                <span class="meta-icon">
-                    ◷
-                </span>
-
-                <div>
-
-                    <small>
-                        Tiempo estimado
-                    </small>
-
-                    <strong>
-                        10 horas
-                    </strong>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="meta-item">
-
-                <span class="meta-icon">
-                    ◫
-                </span>
-
-                <div>
-
-                    <small>
-                        Modalidad
-                    </small>
-
-                    <strong>
-                        Virtual
-                    </strong>
-
-                </div>
-
-            </div>
-
-
-
-            <div class="meta-item">
-
-                <span class="meta-icon">
-                    ✓
-                </span>
-
-                <div>
-
-                    <small>
-                        Evaluación
-                    </small>
-
-                    <strong>
-                        Al final del módulo
-                    </strong>
-
-                </div>
-
-            </div>
-
-
-        </div>
-
-
-
-        <!-- PROGRESO -->
-
-        <div
-            class="module-progress"
-            id="progreso">
-<p class="progress-disclaimer">Registro personal de lectura en este navegador; no equivale a una calificación ni se sincroniza con Classroom.</p>
-
-
-            <div class="progress-information">
-
-                <span>
-                    LECTURA DEL MÓDULO
-                </span>
-
-
-                <strong id="modulePercentage">
-                    0%
-                </strong>
-
-            </div>
-
-
-            <div class="progress-background">
-
-                <div
-                    id="moduleProgressBar"
-                    class="progress-value">
-
-                </div>
-
-            </div>
-
-
-        </div>
-
-
+<section class="ig-lesson" aria-labelledby="titulo-modulo">
+  <div class="ig-lesson-row">
+    <div class="ig-lesson-text">
+      <div class="ig-kicker"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 9 6 3h12l4 6-10 12zM2 9h20M6 3l6 18L18 3M8 9l4-6 4 6"/></svg> Módulo 05 de 08 <span><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2"/></svg> 10 horas</span></div>
+      <h1 id="titulo-modulo">Gemas naturales, sintéticas, tratadas e imitaciones</h1>
+      <p>Reconocimiento y diferenciación de materiales gemológicos naturales, sintéticos, tratados e imitaciones mediante criterios de observación y análisis.</p>
+      <div class="ig-actions">
+        <a class="ig-button" href="#guia-pdf"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H5v20h14V7zM14 2v6h5M8 12h8m-8 4h5"/></svg> Guía en PDF</a>
+        <a class="ig-button" href="#evaluacion"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 4H5v18h14V4h-4M9 2h6v4H9zM8 14l3 3 5-6"/></svg> Ir a la evaluación</a>
+      </div>
     </div>
-
-<figure class="emerald-module-photo"><img src="img/emerald-classification-1200.webp" srcset="img/emerald-classification-600.webp 600w, img/emerald-classification-1200.webp 1200w" sizes="(max-width: 700px) 90vw, 50vw" width="1200" height="800" alt="Esmeralda tallada y cristal en bruto sobre terciopelo" fetchpriority="high" decoding="async"><figcaption>Imagen ilustrativa generada con IA · Colección visual de esmeraldas</figcaption></figure></div></section>
+    <div class="ig-lesson-photo">
+      <img src="img/05-clasificacion.png" width="193" height="84" alt="Gemas sueltas de distintos colores y transparencias" decoding="async">
+      <div id="progreso">
+        <div>Lectura del módulo <strong id="modulePercentage">0%</strong></div>
+        <div class="ig-meter"><span id="moduleProgressBar"></span></div>
+        <p>Registro personal en este navegador, independiente de la calificación en Classroom.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 
 
@@ -349,266 +141,33 @@
     ================================================== -->
 
     <aside class="campus-sidebar">
-
-
-        <div class="sidebar-title">
-            CONTENIDO DEL MÓDULO
-        </div>
-
-
-
-        <a
-            href="#presentacion"
-            class="sidebar-item active">
-
-            <span class="sidebar-icon">
-                ◉
-            </span>
-
-            <span>
-                Presentación
-            </span>
-
-        </a>
-
-
-
-        <a
-            href="#objetivos"
-            class="sidebar-item">
-
-            <span class="sidebar-icon">
-                ◎
-            </span>
-
-            <span>
-                Objetivos
-            </span>
-
-        </a>
-
-
-
-        <a
-            href="#contenido"
-            class="sidebar-item">
-
-            <span class="sidebar-icon">
-                ☷
-            </span>
-
-            <span>
-                Contenido
-            </span>
-
-        </a>
-
-
-
-        <a
-            href="#clasificacion"
-            class="sidebar-item">
-
-            <span class="sidebar-icon">
-                ◈
-            </span>
-
-            <span>
-                Clasificación
-            </span>
-
-        </a>
-
-
-
-        <a
-            href="#material"
-            class="sidebar-item">
-
-            <span class="sidebar-icon">
-                ▧
-            </span>
-
-            <span>
-                Material principal
-            </span>
-
-        </a>
-
-
-
-        <a
-            href="#actividad"
-            class="sidebar-item">
-
-            <span class="sidebar-icon">
-                ✎
-            </span>
-
-            <span>
-                Actividad
-            </span>
-
-        </a>
-
-
-
-        <a
-            href="#evaluacion"
-            class="sidebar-item">
-
-            <span class="sidebar-icon">
-                ☑
-            </span>
-
-            <span>
-                Evaluación
-            </span>
-
-        </a>
-
-
-
-        <div class="sidebar-divider"></div>
-
-
-
-        <div class="sidebar-title">
-            MÓDULOS DEL CURSO
-        </div>
-
-
-
-        <a
-            href="modulo-01.html"
-            class="course-module">
-
-            <span>
-                01
-            </span>
-
-            <strong>
-                Identificación de gemas
-            </strong>
-
-        </a>
-
-
-
-        <a
-            href="modulo-02.html"
-            class="course-module">
-
-            <span>
-                02
-            </span>
-
-            <strong>
-                Propiedades físicas y ópticas
-            </strong>
-
-        </a>
-
-
-
-        <a
-            href="modulo-03.html"
-            class="course-module">
-
-            <span>
-                03
-            </span>
-
-            <strong>
-                Instrumentos gemológicos
-            </strong>
-
-        </a>
-
-
-
-        <a
-            href="modulo-04.html"
-            class="course-module">
-
-            <span>
-                04
-            </span>
-
-            <strong>
-                Diamantes, rubíes, zafiros,
-                esmeraldas y perlas
-            </strong>
-
-        </a>
-
-
-
-        <a
-            href="modulo-05.html"
-            class="course-module active-course-module">
-
-            <span>
-                05
-            </span>
-
-            <strong>
-                Gemas naturales, sintéticas,
-                tratadas e imitaciones
-            </strong>
-
-        </a>
-
-
-
-        <a
-            href="modulo-06.html"
-            class="course-module">
-
-            <span>
-                06
-            </span>
-
-            <strong>
-                Tasación y valoración
-            </strong>
-
-        </a>
-
-
-
-        <a
-            href="modulo-07.html"
-            class="course-module">
-
-            <span>
-                07
-            </span>
-
-            <strong>
-                Esmeraldas colombianas
-            </strong>
-
-        </a>
-
-
-
-        <a
-            href="modulo-08.html"
-            class="course-module">
-
-            <span>
-                08
-            </span>
-
-            <strong>
-                Bonos adicionales
-            </strong>
-
-        </a>
-
-
-    </aside>
+    <details class="ig-outline" open>
+      <summary>Contenido del módulo</summary>
+      <nav aria-label="Secciones del módulo">
+      <a href="#presentacion" class="sidebar-item"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>Presentación</a>
+      <a href="#objetivos" class="sidebar-item"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>Objetivos</a>
+      <a href="#contenido" class="sidebar-item"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>Contenido</a>
+      <a href="#clasificacion" class="sidebar-item"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>Clasificación</a>
+      <a href="#material" class="sidebar-item"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>Material principal</a>
+      <a href="#guia-pdf" class="sidebar-item"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>Guía en PDF</a>
+      <a href="#actividad" class="sidebar-item"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>Actividad</a>
+      <a href="#evaluacion" class="sidebar-item"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>Evaluación</a>
+      </nav>
+    </details>
+    <details class="ig-outline" open>
+      <summary>Módulos del curso</summary>
+      <nav aria-label="Todos los módulos">
+      <a href="modulo-01.html" class="course-module"><span>01</span>Identificación de gemas</a>
+      <a href="modulo-02.html" class="course-module"><span>02</span>Propiedades físicas y ópticas</a>
+      <a href="modulo-03.html" class="course-module"><span>03</span>Instrumentos gemológicos</a>
+      <a href="modulo-04.html" class="course-module"><span>04</span>Diamantes, rubíes, zafiros, esmeraldas y perlas</a>
+      <a href="modulo-05.html" class="course-module" aria-current="page"><span>05</span>Gemas naturales, sintéticas, tratadas e imitaciones</a>
+      <a href="modulo-06.html" class="course-module"><span>06</span>Tasación y valoración</a>
+      <a href="modulo-07.html" class="course-module"><span>07</span>Esmeraldas colombianas</a>
+      <a href="modulo-08.html" class="course-module"><span>08</span>Bonos adicionales</a>
+      </nav>
+    </details>
+  </aside>
 
 
 
@@ -616,7 +175,7 @@
          ÁREA DE APRENDIZAJE
     ================================================== -->
 
-    <main class="learning-area">
+    <main class="learning-area" id="contenido-principal">
 
 
 
@@ -1765,62 +1324,14 @@
      FOOTER
 ===================================================== -->
 
-<footer class="campus-footer">
-
-
-    <div class="footer-container">
-
-
-        <div class="footer-brand">
-
-            <img
-                src="img/logo-iga.png?v=20261109"
-                alt="Instituto Gemológico de Antioquia">
-
-        </div>
-
-
-
-        <div class="footer-information">
-
-
-            <strong>
-                INSTITUTO GEMOLÓGICO DE ANTIOQUIA
-            </strong>
-
-
-            <p>
-                Curso de Gemología
-            </p>
-
-
-            <p>
-                Formación especializada en gemología
-            </p>
-
-
-        </div>
-
-
-
-        <div class="footer-copy">
-
-
-            <p>
-                © 2026 Instituto Gemológico de Antioquia
-            </p>
-
-
-            <p>
-                Todos los derechos reservados
-            </p>
-
-
-        </div>
-
-
-    </div>
-
+<footer class="ig-footer">
+  <div class="ig-footer-row">
+    <a href="index.html"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2 3 5v6q0 7 9 11 9-4 9-11V5zM8 12l3 3 5-6"/></svg><span><strong>Formación en gemología</strong>Instituto Gemológico de Antioquia</span></a>
+    <a href="index.html#modulos"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 9 6 3h12l4 6-10 12zM2 9h20M6 3l6 18L18 3M8 9l4-6 4 6"/></svg><span><strong>Estudio de las gemas</strong>Identificación, análisis y valoración.</span></a>
+    <a href="recursos.html"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-9 10 0 20 9-10 0-20M4 6q8 4 16 0M4 18q8-4 16 0"/></svg><span><strong>Acceso en línea</strong>Guías y recursos de los ocho módulos.</span></a>
+    <a href="evaluaciones.html"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 4H5v18h14V4h-4M9 2h6v4H9zM8 14l3 3 5-6"/></svg><span><strong>Autoevaluación</strong>Tres preguntas al final de cada módulo.</span></a>
+  </div>
+  <p>© 2026 Instituto Gemológico de Antioquia · Todos los derechos reservados</p>
 </footer>
 
 
@@ -1829,6 +1340,7 @@
 
 
 <script src="evaluaciones.js?v=quiz-1"></script>
+<script src="campus.js?v=20261214"></script>
 </body>
 
 </html>

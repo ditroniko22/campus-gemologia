@@ -21,6 +21,8 @@
         rel="stylesheet"
         href="estilos.css?v=quiz-1">
 
+    <meta name="theme-color" content="#03183d">
+    <link rel="stylesheet" href="campus.css?v=20261214">
 </head>
 
 
@@ -31,111 +33,29 @@
      HEADER
 ===================================================== -->
 
-<header class="campus-header">
-
-    <div class="header-container">
-
-
-        <a
-            href="index.html"
-            class="brand">
-
-            <img
-                src="img/logo-iga.png?v=20261109"
-                alt="Instituto Gemológico de Antioquia"
-                class="brand-logo">
-
-        </a>
-
-
-        <nav class="main-navigation" id="navegacion-principal" aria-label="Navegación principal">
-<a href="guia.html">Guía de acceso</a>
-            <a href="https://classroom.google.com/c/ODY5NzM1NDYzODQ5" target="_blank" rel="noopener noreferrer">Classroom ↗</a>
-            <a href="recursos.html#carpetas-drive">Carpetas de Drive</a>
-
-
-            <a href="index.html">
-
-                <span class="nav-icon">
-                    ⌂
-                </span>
-
-                Inicio
-
-            </a>
-
-
-            <a href="index.html#curso">
-
-                <span class="nav-icon">
-                    ◇
-                </span>
-
-                Curso
-
-            </a>
-
-
-            <a href="index.html#modulos">
-
-                <span class="nav-icon">
-                    ▤
-                </span>
-
-                Módulos
-
-            </a>
-
-
-            <a href="recursos.html">
-
-                <span class="nav-icon">
-                    ▣
-                </span>
-
-                Recursos
-
-            </a>
-
-
-            <a
-                href="evaluaciones.html"
-                class="nav-active">
-
-                <span class="nav-icon">
-                    ☑
-                </span>
-
-                Evaluaciones
-
-            </a>
-
-
-            <a href="index.html#progreso">
-
-                <span class="nav-icon">
-                    ◔
-                </span>
-
-                Mi progreso
-
-            </a>
-
-
-        </nav>
-
-
-        <button
-            class="mobile-menu-button" type="button" aria-label="Abrir menú" aria-controls="navegacion-principal" aria-expanded="false"
-            onclick="toggleMenu()">
-
-            ☰
-
-        </button>
-
-
+<a class="ig-skip" href="#contenido-principal">Saltar al contenido</a>
+<header class="ig-top">
+  <div class="ig-header-row">
+    <a class="ig-brand" href="index.html" aria-label="Instituto Gemológico de Antioquia, inicio">
+      <img src="img/logo-iga.png?v=20261109" width="72" height="72" alt="Instituto Gemológico de Antioquia">
+      <span>Instituto Gemológico<br>de Antioquia<small>Campus virtual</small></span>
+    </a>
+    <button class="ig-menu" type="button" aria-expanded="false" aria-controls="navegacion-principal" aria-label="Menú de navegación"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <nav id="navegacion-principal" class="ig-nav" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="index.html#modulos">Módulos</a>
+      <a href="recursos.html">Recursos</a>
+      <a href="evaluaciones.html" aria-current="page">Evaluaciones</a>
+      <a href="guia.html">Guía de acceso</a>
+      <a class="ig-mobile-link" href="recursos.html#carpetas-drive">Carpetas de Drive</a>
+      <a class="ig-mobile-link" href="recursos.html#guias-pdf">Guías en PDF</a>
+      <a class="ig-mobile-link" href="https://classroom.google.com/w/ODY5NzM1NDYzODQ5/t/all" target="_blank" rel="noopener noreferrer">Trabajo de clase <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3h7v7m0-7L11 13m-1-8H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/></svg></a>
+    </nav>
+    <div class="ig-tools">
+      <a class="ig-status" href="index.html#progreso" aria-label="Mi progreso"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 21h20M5 17v-5h2v5zM11 17V8h2v9zM17 17V3h2v14z"/></svg><span>Mi progreso</span></a>
+      <a class="ig-room" href="https://classroom.google.com/c/ODY5NzM1NDYzODQ5" target="_blank" rel="noopener noreferrer" aria-label="Abrir Google Classroom"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 9 12 4l11 5-11 5zM5 11v6q7 6 14 0v-6m3-1v9"/></svg><span>Classroom</span><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3h7v7m0-7L11 13m-1-8H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/></svg></a>
     </div>
-
+  </div>
 </header>
 
 
@@ -170,7 +90,7 @@
      HERO
 ===================================================== -->
 
-<main>
+<main id="contenido-principal">
 <section class="home-section"><div class="section-container"><div class="info-callout"><div><h2>Estado de las evaluaciones</h2><p>Los ocho módulos incluyen una evaluación de tres preguntas con respuesta única, puntuación inmediata y explicaciones. Los resultados son de práctica y no se envían a Classroom.</p><a class="gold-button" href="https://classroom.google.com/w/ODY5NzM1NDYzODQ5/t/all" target="_blank" rel="noopener noreferrer">Consultar trabajo de clase ↗</a></div></div></div></section>
 <section class="evaluation-page-hero">
 
@@ -838,84 +758,21 @@
      FOOTER
 ===================================================== -->
 
-<footer class="campus-footer">
-
-
-    <div class="footer-container">
-
-
-        <div class="footer-brand">
-
-            <img
-                src="img/logo-iga.png?v=20261109"
-                alt="Instituto Gemológico de Antioquia">
-
-        </div>
-
-
-        <div class="footer-information">
-
-            <strong>
-                INSTITUTO GEMOLÓGICO DE ANTIOQUIA
-            </strong>
-
-            <p>
-                Curso de Gemología
-            </p>
-
-            <p>
-                Formación especializada en gemología
-            </p>
-
-        </div>
-
-
-        <div class="footer-links">
-
-            <strong>
-                Campus
-            </strong>
-
-            <a href="index.html">
-                Inicio
-            </a>
-
-            <a href="index.html#modulos">
-                Módulos
-            </a>
-
-            <a href="recursos.html">
-                Recursos
-            </a>
-
-            <a href="evaluaciones.html">
-                Evaluaciones
-            </a>
-
-        </div>
-
-
-        <div class="footer-copy">
-
-            <p>
-                © 2026 Instituto Gemológico de Antioquia
-            </p>
-
-            <p>
-                Todos los derechos reservados
-            </p>
-
-        </div>
-
-
-    </div>
-
+<footer class="ig-footer">
+  <div class="ig-footer-row">
+    <a href="index.html"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2 3 5v6q0 7 9 11 9-4 9-11V5zM8 12l3 3 5-6"/></svg><span><strong>Formación en gemología</strong>Instituto Gemológico de Antioquia</span></a>
+    <a href="index.html#modulos"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 9 6 3h12l4 6-10 12zM2 9h20M6 3l6 18L18 3M8 9l4-6 4 6"/></svg><span><strong>Estudio de las gemas</strong>Identificación, análisis y valoración.</span></a>
+    <a href="recursos.html"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-9 10 0 20 9-10 0-20M4 6q8 4 16 0M4 18q8-4 16 0"/></svg><span><strong>Acceso en línea</strong>Guías y recursos de los ocho módulos.</span></a>
+    <a href="evaluaciones.html"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 4H5v18h14V4h-4M9 2h6v4H9zM8 14l3 3 5-6"/></svg><span><strong>Autoevaluación</strong>Tres preguntas al final de cada módulo.</span></a>
+  </div>
+  <p>© 2026 Instituto Gemológico de Antioquia · Todos los derechos reservados</p>
 </footer>
 
 
 
 <script src="script.js"></script>
 
+<script src="campus.js?v=20261214"></script>
 </body>
 
 </html>
